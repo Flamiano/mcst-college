@@ -202,7 +202,7 @@ export default function AdmissionsPage() {
               <li>
                 Proof of Mandaluyong Residence (any ONE of the following):
                 <ul className="list-disc list-inside ml-5 mt-1 space-y-1">
-                  <li>Voter's ID of the applicant or their parents</li>
+                  <li>Voter&apos;s ID of the applicant or their parents</li>
                   <li>
                     Any government-issued ID of the student, parent/s, or legal
                     guardian showing address in Mandaluyong City
@@ -262,7 +262,7 @@ export default function AdmissionsPage() {
               </li>
               <li>
                 Submit required documents <strong>in person</strong> at the
-                Registrar's Office (Ground Floor, Administrative Building)
+                Registrar&apos;s Office (Ground Floor, Administrative Building)
                 starting <strong>February 17, 2025</strong>
                 <br />
                 <span className="text-sm text-gray-600">

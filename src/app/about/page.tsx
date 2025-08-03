@@ -188,7 +188,7 @@ export default function AboutPage() {
             <p className="text-gray-300 text-lg">
               To cultivate a culture of excellence in Science and Technology
               pursuing the improvement of the quality of life of every Mandaleño
-              to bring about the city's sustainable development and resiliency
+              to bring about the city&apos;s sustainable development and resiliency
               towards nation building.
             </p>
           </motion.div>

@@ -79,7 +79,7 @@ export default function ArtsCom() {
           <h2 className="text-3xl font-extrabold mb-6">Possible Careers</h2>
           <p className="text-lg text-gray-300 mb-10 max-w-3xl">
             A Bachelor of Arts in Communication opens the door to a wide array
-            of exciting and meaningful career paths. Whether you're passionate
+            of exciting and meaningful career paths. Whether you&apos;re passionate
             about media, public relations, digital content, or organizational
             communication, this program equips you with the skills to thrive in
             today’s fast-paced communication landscape.
